@@ -141,3 +141,23 @@ body{background-color:var(--bg);background-image:radial-gradient(900px 480px at 
 .note .pull{border-left:3px solid var(--green);padding:3px 0 3px 20px;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:20px;line-height:1.6;color:#1d5e3c}
 .notes-page .section-note{max-width:700px;margin:8px 0 96px 7px;padding-top:26px;border-top:1px solid #cfdfd1}
 @media(max-width:540px){.note{padding-left:24px}.note p,.note .four-q li{font-size:16px}.note .pull{font-size:18px}}
+
+/* v12 */
+.feed-label{margin:0;padding:0 0 26px 34px;font-size:17px;line-height:1.6;color:#3f5a4a;font-style:italic}
+@media(max-width:540px){.feed-label{padding-left:24px;font-size:16px}}
+
+/* ---------- v15: research interests ---------- */
+.interest-lead{max-width:780px;font-size:20px;line-height:1.65;color:#2b3b33;margin:0 0 40px}
+.interest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.interest-card{background:#fff;border:1px solid #d3e2d4;border-top:3px solid var(--green);border-radius:8px;padding:28px 26px 24px;box-shadow:0 10px 28px #1d5e3c12;display:flex;flex-direction:column}
+.interest-num{font-family:'DM Mono',monospace;font-size:12px;color:var(--green);letter-spacing:.1em}
+.interest-card h3{font-size:21px;line-height:1.3;margin:14px 0 12px;color:#16281f}
+.interest-card p{font-size:15px;line-height:1.7;color:#3d4d44;margin:0 0 14px}
+.interest-card .related{margin:auto 0 0;padding-top:14px;border-top:1px solid #e1ebe1;font-size:13px;line-height:1.7;color:#55645a}
+.interest-card .related span{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.06em;color:#3f6b55;display:block;margin-bottom:4px}
+.interest-card .related a{color:var(--green);font-weight:700;border-bottom:1px solid #b5ceba}
+.interest-card .related a:hover{border-bottom-color:var(--green)}
+.interest-foot{margin:30px 0 0;max-width:780px;font-size:16px;line-height:1.7;color:#3f5a4a;font-style:italic}
+.research-row{scroll-margin-top:100px}
+@media(max-width:1000px){.interest-grid{grid-template-columns:1fr}.interest-lead{font-size:18px}}
+@media(min-width:781px) and (max-width:900px){.nav{gap:9px}.nav>a{font-size:10.5px}.nav>a.nav-cv{padding:7px 8px}}
