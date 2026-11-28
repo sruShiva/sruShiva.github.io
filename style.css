@@ -161,3 +161,10 @@ body{background-color:var(--bg);background-image:radial-gradient(900px 480px at 
 .research-row{scroll-margin-top:100px}
 @media(max-width:1000px){.interest-grid{grid-template-columns:1fr}.interest-lead{font-size:18px}}
 @media(min-width:781px) and (max-width:900px){.nav{gap:9px}.nav>a{font-size:10.5px}.nav>a.nav-cv{padding:7px 8px}}
+
+/* ---------- v18: hero photo ---------- */
+.hero-photo{margin:0;width:100%;max-width:360px;justify-self:end}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:16px;border:1px solid #cfdfd1;box-shadow:14px 14px 0 #dbe9d8;background:#e3eee1}
+@media(min-width:1001px){.hero{grid-template-columns:minmax(0,1fr) 360px;gap:72px;align-items:center}}
+@media(max-width:1000px){.hero-photo{justify-self:start;max-width:280px;margin-top:4px}.hero-photo img{box-shadow:10px 10px 0 #dbe9d8}}
+@media(min-width:1001px){.hero h1{font-size:clamp(44px,5.4vw,72px)}}
