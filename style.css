@@ -138,3 +138,28 @@ h2{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.25;lett
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .feed-label+.note{border-top:0;padding-top:14px}
+
+/* ---------- v24: left sidebar (photo + links), main content on the right ---------- */
+body.home{--max:1040px}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:64px;width:min(var(--max),calc(100% - 48px));margin:0 auto;padding-top:48px;align-items:start}
+.layout .wrap{width:auto;margin-inline:0}
+.sidebar{position:sticky;top:92px}
+.sidebar .hero-photo{margin:0 0 20px;width:100%}
+.side-affil{margin:0 0 16px;font-size:15px;line-height:1.55;color:var(--muted)}
+.side-affil strong{color:var(--ink);font-weight:600}
+.side-links{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;gap:8px;font-size:15px}
+.side-links a{font-weight:500}
+.intro{padding:0 0 8px}
+.intro h1{margin-top:0}
+.layout .quote-band{margin-top:48px}
+@media(max-width:860px){
+  .layout{grid-template-columns:1fr;gap:28px;padding-top:32px}
+  .sidebar{position:static;display:grid;grid-template-columns:150px minmax(0,1fr);column-gap:22px;align-items:start}
+  .sidebar .hero-photo{grid-row:1/span 2;margin:0}
+  .side-affil{margin:0 0 10px}
+  .side-links{border-top:0;padding-top:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+}
+@media(max-width:420px){
+  .sidebar{grid-template-columns:110px minmax(0,1fr);column-gap:16px}
+  .side-affil{font-size:14px}
+}
